@@ -1,0 +1,14 @@
+BENKUM SHS LMS SOURCE PACKAGE
+
+- README.md
+- package.json
+- index.html
+- vite.config.js
+- .env.example
+- src/main.jsx
+- src/supabase.js
+- src/App.jsx
+- src/style.css
+- supabase/schema.sql
+
+Open README.md first for setup instructions.
